@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulação AtomTrans Modular</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="canvas-wrapper">
+            <canvas id="mainCanvas"></canvas>
+            <div id="status">Carregando módulos...</div>
+        </div>
+        
+        <div id="controls">
+          <h2>Controles</h2>
+	  <div class="control-group">
+	    <label>Nível Inicial (n1)</label>
+	    <select id="n1Select">
+            </select>
+	    
+	    <label>Nível Final (n2)</label>
+	    <select id="n2Select">
+            </select>
+	  </div>
+            <div class="control-group">
+                <label>Configuração Inicial</label>
+                <select id="setupSelect"></select>
+                <button id="resetBtn">Reiniciar</button>
+            </div>
+            <div class="control-group">
+                <label>Velocidade</label>
+                <input type="range" id="speedRange" min="1" max="200" value="15">
+            </div>
+             <div class="control-group">
+                <label>Intensidade</label>
+                <input type="range" id="strengthRange" min="85" max="200" value="149">
+            </div>
+             <div class="control-group">
+                <label>Brilho</label>
+                <input type="range" id="brightnessRange" min="1" max="4000" value="1191">
+            </div>
+            <div class="control-group">
+                <label>Resolução</label>
+                <input type="range" id="resRange" min="20" max="240" step="2" value="100">
+            </div>
+            <div class="control-group">
+                <label><input type="checkbox" id="checkColor" checked> Fase como Cor</label>
+                <label><input type="checkbox" id="checkAxes" checked> Mostrar Eixos</label>
+                <label><input type="checkbox" id="checkPot" checked> Potencial/Energia</label>
+            </div>
+            <div class="control-group">
+                <select id="dirSelect">
+                    <option value="0">Eixo X</option>
+                    <option value="1">Eixo Y</option>
+                    <option value="2">Eixo Z</option>
+                    <option value="3">Circular Anti-Horário</option>
+                    <option value="4">Circular Horário</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
